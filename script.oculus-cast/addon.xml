@@ -1,0 +1,15 @@
+<addon id="script.oculus-cast" version="1.0.0" name="Oculus Cast" provider-name="me">
+    <extension point="xbmc.python.script" library="run.py" />
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary>Runs a Bash script</summary>
+        <description>Runs your external bash script.</description>
+        <platform>linux</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+
